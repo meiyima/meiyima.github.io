@@ -73,7 +73,7 @@ img {
   color: #236B8E;  
 }
 
-a.pubname{
+.pubname{
   color:#333333;
   /*font-size: 18px;*/
   font-style:italic;
@@ -209,4 +209,55 @@ a.pubname:hover{
 
 .hidden-div {
     display: none;
+}
+
+/* Preserve the original page spacing for generated sections. */
+.mainpanel .site-list {
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.activity-list > li,
+.lab-profile {
+  margin-bottom: 1.5rem;
+}
+
+.mainpanel .lab-profile-name {
+  font-size: 120%;
+}
+
+.lab-profile img {
+  width: 100%;
+}
+
+.lab-profile:has(img) .lab-profile-name {
+  margin-top: 1.5rem;
+}
+
+.lab-profile-name + p {
+  margin-top: 1.5rem;
+}
+
+.service-heading {
+  margin-top: 1.5rem;
+}
+
+.abstract-toggle {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #236B8E;
+  cursor: pointer;
+}
+
+.abstract-toggle:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+@media (max-width: 575.98px) {
+  .abstract {
+    margin-right: 0;
+    margin-left: 0;
+  }
 }
