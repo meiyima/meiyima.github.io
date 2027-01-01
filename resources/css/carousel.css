@@ -107,6 +107,13 @@ a.pubname:hover{
   /*font-weight:bold;*/
   color: #b30059;
 }
+.mainpanel .publication-award {
+  color: #b30059;
+}
+.publication-award-icon {
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", emoji;
+  font-weight: normal;
+}
 .mainpanel li {
 
   font-size: 15px;
@@ -226,8 +233,10 @@ a.pubname:hover{
   font-size: 120%;
 }
 
-.lab-profile img {
+.lab-profile img.circle {
   width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
 }
 
 .lab-profile:has(img) .lab-profile-name {
